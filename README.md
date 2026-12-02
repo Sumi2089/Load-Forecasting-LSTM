@@ -9,7 +9,7 @@ This project investigates short-term electricity load forecasting using machine 
 
 Source: I've measured the datasheet from the substation of Gopalganj Science and Technology University, Bangladesh.
 
-Description: Historical electricity demand data between 2 June, 2021 to 2 June, 2023 with releavent features.
+Description: Historical electricity demand data between 2 June, 2021 to 30 June, 2023 with releavent features.
 
 Preprocessing: Data cleaning, chronological ordering, feature scaling, and preparation of input sequences.
 
