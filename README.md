@@ -7,11 +7,9 @@ This project investigates short-term electricity load forecasting using machine 
 
 2. Dataset
 
-Source: I've taken dataset from Power Grid Company of Bangladesh Ltd.(PGCB official ERP portal), Bangladesh.
+Source: I've measured the datasheet from the substation of Gopalganj Science and Technology University, Bangladesh.
 
-Page title: Demand, supply/generation, and load-shedding records.
-
-Description: Historical electricity demand data between 1 January, 2023 to 1 January, 2026 with releavent features.
+Description: Historical electricity demand data between 2 June, 2021 to 2 June, 2023 with releavent features.
 
 Preprocessing: Data cleaning, chronological ordering, feature scaling, and preparation of input sequences.
 
