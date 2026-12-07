@@ -7,7 +7,7 @@ This project investigates short-term electricity load forecasting using machine 
 
 ### 2. Dataset
 
-Source: I've measured the datasheet from the substation of Gopalganj Science and Technology University, Bangladesh.
+**Source:** The dataset was collected through measurements at the substation of Gopalganj Science and Technology University, Bangladesh.
 
 Description: Historical electricity demand data between 2 June, 2021 to 30 June, 2023 with releavent features.
 
@@ -27,7 +27,7 @@ CNN-BiLSTM
 Support Vector Regression (SVR)
 
 
-### 4.Evaluation Metrics
+### 4. Evaluation Metrics
 
 Mean Absolute Error (MAE)
 
@@ -36,7 +36,7 @@ Root Mean Squared Error (RMSE)
 Coefficient of Determination (R²)
 
 
-### 5.Tools and Libraries
+### 5. Tools and Libraries
 
 Google Colab
 
@@ -53,13 +53,13 @@ Pandas: 2.2.3
 Scikit-learn: 1.6.1
 
 
-### 6.Results
+### 6. Results
 
 The performance of the five models (LSTM, BiLSTM, CNN-LSTM, CNN-BiLSTM, and SVR) was evaluated using Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and the coefficient of determination (R²).
 
 In the updated experiments, BiLSTM achieved the best overall forecasting performance among the evaluated models.
 
-**Note:** The results in this repository are based on an updated implementation using newer library versions. In my original undergraduate thesis experiments, LSTM achieved the lowest prediction error. Therefore, the results may differ between the two implementations.
+**Note on Experimented Results:** The results in this repository are based on an updated implementation using newer library versions. In my original undergraduate thesis experiments, LSTM achieved the lowest prediction error. Therefore, the results may differ between the two implementations.
 
 
 ### 7. How to Run
